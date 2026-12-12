@@ -1,0 +1,11 @@
+{
+  "name": "bankbridge",
+  "version": "1.0.0",
+  "description": "BankBridge gives Claude, ChatGPT, Cursor and any MCP agent read-only access to your bank, card and brokerage accounts. Live on every call, nothing stored. $5 a month per connected bank.",
+  "mcpServers": {
+    "bankbridge": {
+      "httpUrl": "https://bankbridge.money/api/mcp"
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}
