@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "bankbridge": {
+      "url": "https://bankbridge.money/api/mcp"
+    }
+  }
+}
