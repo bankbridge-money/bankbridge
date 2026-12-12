@@ -1,0 +1,24 @@
+{
+  "name": "bankbridge",
+  "displayName": "BankBridge",
+  "version": "1.0.0",
+  "description": "BankBridge gives Claude, ChatGPT, Cursor and any MCP agent read-only access to your bank, card and brokerage accounts. Live on every call, nothing stored. $5 a month per connected bank.",
+  "author": {
+    "name": "Great Work LLC",
+    "email": "hello@greatwork.company"
+  },
+  "homepage": "https://bankbridge.money",
+  "repository": "https://github.com/bankbridge-money/bankbridge",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "mcp server",
+    "bank",
+    "personal finance",
+    "claude",
+    "chatgpt",
+    "ai agent",
+    "transactions"
+  ],
+  "logo": "assets/icon-512.png"
+}
