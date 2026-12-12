@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "money.bankbridge/server",
+  "title": "BankBridge",
+  "description": "Read-only bank data for Claude, ChatGPT and any MCP agent. $5/mo per bank.",
+  "version": "1.0.0",
+  "websiteUrl": "https://bankbridge.money",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://bankbridge.money/api/mcp"
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/bankbridge-money/bankbridge",
+    "source": "github"
+  }
+}
